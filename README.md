@@ -38,6 +38,7 @@ Sources about LLM that I'm actively following.
 
 - [Everything about LLMs](https://github.com/tianlinxu312/Everything-about-LLMs)
 - [llm-papers](https://github.com/wenet-e2e/llm-papers)
+- [BlogLLM](https://blogllm.com) - Plain-language articles, courses and in-browser practice problems on LLMs and AI agents.
 
 ### Agents
 
